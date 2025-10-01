@@ -1,0 +1,108 @@
+/* ===== Reset & Body ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #141414, #1d1d1d); /* สีพื้นหลังแบบไล่ระดับ */
+  color: #ffffff;           /* ตัวอักษรสีขาว */
+  font-family: 'Montserrat', 'Noto Sans Thai', sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  color: #E50914;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ===== Section ===== */
+.section {
+  text-align: center;
+  
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* ===== Card Container ===== */
+.card-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.card-container a {
+  text-decoration: none;
+  display: inline-block; /* ทำให้คลิกทั้งกล่อง */
+}
+/* ===== Card ===== */
+.card {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #ccc;
+  text-align: center;
+}
+
+/* ===== Hover Effect ===== */
+.card:hover {
+  transform: scale(1.1);
+}
+.card:hover p {
+  color: #fff;
+}
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .card-container {
+    gap: 20px;
+  }
+  .card {
+    width: 120px;
+  }
+  .card img {
+    width: 120px;
+    height: 120px;
+  }
+}
+    .card p {
+        font-size: 14px;
+    }
+            
